@@ -1,5 +1,8 @@
 # Vee Plugins
 
+> [!IMPORTANT]
+> **Vee Plugins has been archived in favor of [Stackbar Plugins](https://github.com/navbytes/stackbar-plugins)** — curated, signed, prebuilt Swift plugins for **[Stackbar](https://github.com/navbytes/stackbar)** ([stackbar.app/plugins](https://stackbar.app/plugins/)).
+
 A **curated** plugin store for [Vee](https://github.com/navbytes/vee), the native
 macOS menu-bar script runner.
 
